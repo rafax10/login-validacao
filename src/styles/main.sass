@@ -1,0 +1,79 @@
+@import 'variables';
+@import 'mixins';
+@import './mobile.css'
+
+* 
+  margin: 0
+  padding: 0
+  box-sizing: border-box
+
+
+
+
+
+
+.login-page 
+  min-height: 100vh;
+  background: $background-gradient;
+  font-family: $font-family;
+
+  @include flex-center;
+
+
+.login-card 
+  background: #ffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: $radius;
+
+  @include card-shadow;
+  h1 
+    text-align: center;
+    color: $text-dark;
+    margin-bottom: 24px;
+  
+
+
+.form-group 
+  margin-bottom: 18px;
+
+  label 
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: $text-dark;
+  
+
+  input 
+    width: 100%;
+    height: $input-height;
+    padding: 0 12px;
+    border-radius: $radius;
+    border: 1px solid $border-color;
+    font-size: 14px;
+
+    &:focus 
+      outline: none;
+      border-color: $primary-color;
+    
+  
+
+
+.login-button 
+  width: 100%;
+  height: $input-height;
+  margin-top: 10px;
+  background: $primary-color;
+  border: none;
+  border-radius: $radius;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background 0.3s;
+
+  &:hover 
+    background: $primary-hover;
+  

@@ -1,0 +1,41 @@
+@media (max-width: 480px) {
+  .login-page {
+    padding: 16px;
+  }
+
+  .login-card {
+    width: 100%;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  h1 {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  .form-group {
+    margin-bottom: 14px;
+
+    label {
+      font-size: 13px;
+    }
+
+    input {
+      height: 44px;
+      font-size: 14px;
+    }
+  }
+
+  .login-button {
+    height: 44px;
+    font-size: 15px;
+  }
+
+  .password-group {
+    .toggle-password {
+      top: 34px; 
+      font-size: 16px;
+    }
+  }
+}
