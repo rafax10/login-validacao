@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# 🚀 Login com Validação de Formulário
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📷 Preview
+![Preview do projeto](./imagens/preview.jpeg)
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Descrição
+Este projeto implementa um sistema de login de usuário com validação de formulário.
 
-### `npm start`
+O sistema impede o envio do formulário caso os campos de e-mail ou senha estejam vazios, garantindo uma melhor experiência do usuário e prevenindo erros básicos de validação.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚧 Status do Projeto
 
-### `npm test`
+Projeto em andamento. Novas funcionalidades serão adicionadas conforme o avanço dos estudos em React.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🎯 Objetivo do Projeto
+Projeto desenvolvido com o objetivo de praticar React, validação de formulários e organização de código, além de servir como item de portfólio.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tecnologias Utilizadas
+- React (Create React App)
+- JavaScript (ES6+)
+- Sass (SCSS)
+- CSS
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ⚙️ Funcionalidades
+- Inserção de e-mail e senha do usuário
+- Validação dos campos obrigatórios
+- Bloqueio do envio do formulário quando os campos estão vazios
+- Feedback visual para o usuário
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ▶️ Como rodar o projeto
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+# clonar o repositório
+git clone https://github.com/rafax10/login-validacao.git
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# entrar na pasta do projeto
+cd login
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# instalar dependências
+npm install
+npm Sass
+# rodar o projeto
+npm start
